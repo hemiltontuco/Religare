@@ -127,11 +127,12 @@
           <p>Escolha o produto e as variações desejadas. Enviaremos sua solicitação diretamente para nossa equipe, que vai entrar em contato para combinar os detalhes e o pagamento.</p>
         </div>
 
-        <form id="piece-order-form" class="contact-form" action="https://formsubmit.co/ajax/contato@religare.design" method="POST">
-          <input type="hidden" name="_subject" value="Interesse na obra: Bela Flor — site Religare" />
-          <input type="hidden" name="_template" value="table" />
+        <form id="piece-order-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="53be3736-4fb5-4634-a7bc-92e48c65374d" />
+          <input type="hidden" name="subject" value="Interesse na obra: Bela Flor — site Religare" />
+          <input type="hidden" name="from_name" value="Site Religare" />
           <input type="hidden" name="Obra" value="Bela Flor — Coleção Paz" />
-          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <input type="checkbox" name="botcheck" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
           <fieldset class="form-field product-type-choice">
             <legend>Produto de interesse</legend>
@@ -175,7 +176,7 @@
             </div>
             <div class="form-field">
               <label for="piece-email">E-mail</label>
-              <input id="piece-email" name="Email" type="email" autocomplete="email" placeholder="seu@email.com" required />
+              <input id="piece-email" name="email" type="email" autocomplete="email" placeholder="seu@email.com" required />
             </div>
           </div>
 

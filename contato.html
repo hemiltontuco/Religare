@@ -66,15 +66,16 @@
         <p>Preencha os campos abaixo. Sua mensagem será enviada diretamente para a nossa equipe.</p>
       </div>
 
-      <form id="contact-form" class="contact-form" action="https://formsubmit.co/ajax/contato@religare.design" method="POST">
-        <input type="hidden" name="_subject" value="Nova mensagem pelo site Religare" />
-        <input type="hidden" name="_template" value="table" />
-        <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+      <form id="contact-form" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="53be3736-4fb5-4634-a7bc-92e48c65374d" />
+        <input type="hidden" name="subject" value="Nova mensagem pelo site Religare" />
+        <input type="hidden" name="from_name" value="Site Religare" />
+        <input type="checkbox" name="botcheck" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
         <div class="form-row">
           <div class="form-field">
             <label for="name">Nome</label>
-            <input id="name" name="name" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required />
+            <input id="name" name="Nome" type="text" autocomplete="name" placeholder="Como podemos chamar você?" required />
           </div>
           <div class="form-field">
             <label for="email">E-mail</label>
@@ -84,12 +85,12 @@
 
         <div class="form-field">
           <label for="subject">Assunto</label>
-          <input id="subject" name="subject" type="text" placeholder="Sobre o que você quer conversar?" required />
+          <input id="subject" name="Assunto" type="text" placeholder="Sobre o que você quer conversar?" required />
         </div>
 
         <div class="form-field">
           <label for="message">Mensagem</label>
-          <textarea id="message" name="message" rows="7" placeholder="Compartilhe sua ideia, dúvida ou convite." required></textarea>
+          <textarea id="message" name="Mensagem" rows="7" placeholder="Compartilhe sua ideia, dúvida ou convite." required></textarea>
         </div>
 
         <div class="form-actions">
